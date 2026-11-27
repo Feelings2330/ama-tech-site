@@ -1,1 +1,1 @@
-# ama-tech-site
+# adswithamatech
