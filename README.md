@@ -1,2 +1,2 @@
-# ama-tech
+# amatech
 
